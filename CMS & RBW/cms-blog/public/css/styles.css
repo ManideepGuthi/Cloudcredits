@@ -1,0 +1,47 @@
+/* Professional theme */
+:root {
+  --brand-primary: #2563eb; /* cobalt */
+  --brand-primary-600: #1d4ed8;
+  --brand-accent: #06b6d4; /* cyan */
+  --brand-dark: #0b1324;
+  --brand-muted: #8fa0b8;
+  --surface: #ffffff;
+  --surface-alt: #f7f9fc;
+}
+html, body {
+  height: 100%;
+}
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+  display: flex;
+  flex-direction: column;
+}
+.site-hero {
+  background: radial-gradient(1200px 400px at -10% -10%, rgba(37,99,235,.28), transparent 60%),
+              linear-gradient(180deg, #0b1324, #0f2342);
+}
+.hero-subtitle {
+  color: rgba(255,255,255,.7);
+}
+.site-footer {
+  margin-top: auto;
+}
+img { max-width: 100%; height: auto; }
+.card-title { min-height: 2.4em; }
+.navbar-brand { font-weight: 700; letter-spacing: .2px; }
+.navbar-branding { background: linear-gradient(90deg, var(--brand-dark), #0e1b34 50%, var(--brand-dark)); }
+.navbar .nav-link.active, .navbar .nav-link:hover { color: var(--brand-accent) !important; }
+.card { transition: transform .12s ease, box-shadow .12s ease; border: 1px solid rgba(17,24,39,.06); background: var(--surface); }
+.card:hover { transform: translateY(-2px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.15); }
+.btn-primary { background: var(--brand-primary); border-color: var(--brand-primary); box-shadow: 0 .25rem .5rem rgba(37,99,235,.25); }
+.btn-primary:hover { background: var(--brand-primary-600); border-color: var(--brand-primary-600); }
+.badge.bg-secondary { background-color: var(--brand-accent) !important; }
+.form-control:focus { border-color: var(--brand-accent); box-shadow: 0 0 0 .2rem rgba(6,182,212,.25); }
+.table thead th { background: var(--surface-alt); }
+
+/* Card actions (three-dots) */
+.card-actions { position: absolute; top: .5rem; right: .5rem; opacity: 0; transition: opacity .12s ease; }
+.card:hover .card-actions { opacity: 1; }
+.btn-icon { width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; }
+
+

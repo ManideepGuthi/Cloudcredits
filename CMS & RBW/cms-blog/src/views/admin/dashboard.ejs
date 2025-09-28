@@ -1,0 +1,30 @@
+<div class="d-flex justify-content-end mb-3">
+  <a class="btn btn-success" href="/admin/add">Add New</a>
+</div>
+<div class="table-responsive">
+  <table class="table table-striped align-middle">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Created</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% posts.forEach(function(post){ %>
+        <tr>
+          <td><%= post.title %></td>
+          <td><%= new Date(post.createdAt).toLocaleString() %></td>
+          <td>
+            <a class="btn btn-sm btn-primary" href="/admin/edit/<%= post._id %>">Edit</a>
+            <form action="/admin/delete/<%= post._id %>?_method=DELETE" method="POST" class="d-inline">
+              <button class="btn btn-sm btn-danger" onclick="return confirm('Delete this post?')">Delete</button>
+            </form>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+
+
