@@ -16,7 +16,7 @@ exports.getMe = async (req, res) => {
 };
 
 exports.getAdd = (req, res) => {
-  res.render('admin/add', { error: null, title: 'New Post', pageTitle: 'New Post' });
+  res.render('admin/add', { error: null, title: 'New Post', pageTitle: 'New Post', formAction: '/me/add' });
 };
 
 exports.postAdd = async (req, res) => {
@@ -36,7 +36,7 @@ exports.postAdd = async (req, res) => {
 exports.getEdit = async (req, res) => {
   const post = await Post.findOne({ _id: req.params.id, author: req.session.userId }).lean();
   if (!post) return res.redirect('/me');
-  res.render('admin/edit', { post, error: null, title: 'Edit Post', pageTitle: 'Edit Post' });
+  res.render('admin/edit', { post, error: null, title: 'Edit Post', pageTitle: 'Edit Post', formAction: '/me/edit/' + req.params.id + '?_method=PUT' });
 };
 
 exports.putEdit = async (req, res) => {

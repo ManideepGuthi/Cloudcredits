@@ -27,6 +27,11 @@
       </div>
     </div>
   <% }) %>
+  <% if (!posts.length) { %>
+    <div class="col-12">
+      <div class="alert alert-info">No posts yet. Use Control Panel to create your first post.</div>
+    </div>
+  <% } %>
 <script>
   function copyShare(path){
     const url = location.origin + path;

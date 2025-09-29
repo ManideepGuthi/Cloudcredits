@@ -1,7 +1,7 @@
 <article class="py-4">
   <h1 class="mb-3"><%= post.title %></h1>
   <% if (post.imageUrl) { %>
-    <img src="<%= post.imageUrl %>" class="img-fluid rounded mb-3" alt="">
+    <img src="<%= post.imageUrl %>" class="img-fluid rounded mb-3 blog-detail-image" alt="">
   <% } %>
   <div class="text-muted mb-2">Published <%= new Date(post.createdAt).toLocaleDateString() %></div>
   <div><%- post.content %></div>

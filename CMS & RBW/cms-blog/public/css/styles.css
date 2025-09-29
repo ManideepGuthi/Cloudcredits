@@ -39,6 +39,13 @@ img { max-width: 100%; height: auto; }
 .form-control:focus { border-color: var(--brand-accent); box-shadow: 0 0 0 .2rem rgba(6,182,212,.25); }
 .table thead th { background: var(--surface-alt); }
 
+/* Blog detail image: minimal size constraint */
+.blog-detail-image {
+  max-height: 420px;
+  width: 100%;
+  object-fit: cover;
+}
+
 /* Card actions (three-dots) */
 .card-actions { position: absolute; top: .5rem; right: .5rem; opacity: 0; transition: opacity .12s ease; }
 .card:hover .card-actions { opacity: 1; }
